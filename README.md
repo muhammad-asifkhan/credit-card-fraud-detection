@@ -1,5 +1,9 @@
 # Credit card fraud detection
 
+**[Launch the live Streamlit demo →](https://muhammad-asifkhan.github.io/credit-card-fraud-detection/)**
+
+The demo runs in your browser using stlite. The first visit downloads the Python runtime and model, which may take a minute. Choose sample #51 to try a known fraud case, then adjust the threshold or transaction features to see how the decision changes.
+
 [Executed notebook](Fraud_Detection.ipynb) · [Run the dashboard](#run-the-dashboard) · [Presentation](Fraud_Detection.pptx) · [Study guide](Fraud_Study_Guide.pdf) · [Code walkthrough](Notebook_Walkthrough.pdf)
 
 How many fraudulent payments can a review team catch with a limited number of alerts? This project compares five model configurations on 284,807 anonymized transactions and uses a Streamlit dashboard to explore that decision one payment at a time.
@@ -64,6 +68,8 @@ SHAP summarizes how each feature moved the raw model score across 1,500 test pay
 ![SHAP summary with V4 and V14 ranked highest by mean absolute contribution](outputs/05_shap_summary.png)
 
 ## Run the dashboard
+
+For the hosted version, [open the live demo](https://muhammad-asifkhan.github.io/credit-card-fraud-detection/). GitHub Pages serves the files in `docs/`. After retraining, run `python build_demo.py` in the project environment to rebuild the browser version and check its predictions against the saved classifier before publishing.
 
 The repository includes the fitted classifier, scaler and 75 anonymized examples. The full dataset is only needed for retraining. Run these commands in PowerShell from a directory where you want to clone the project.
 
