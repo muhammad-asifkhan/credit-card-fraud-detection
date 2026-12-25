@@ -1,0 +1,5 @@
+LightGBM SMOTE at 0.79
+TN 56858, FP 6, FN 17, TP 81
+Missed fraud $2,040, false alerts $12
+Total cost $2,052
+Savings vs no alerts $9,708
