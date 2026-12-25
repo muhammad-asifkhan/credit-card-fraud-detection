@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+deckbuild/
+*.inspect.ndjson
+.env*
+.streamlit/secrets.toml
+kaggle.json
+data/*
+!data/demo_samples.csv
+outputs/scores.csv
+outputs/validation.csv
+outputs/shap_input.csv
